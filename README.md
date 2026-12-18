@@ -1,6 +1,3 @@
-# 💫 About Me:
-🔭 I’m currently working on Montrias <br>🤝 I’m looking for help with UI skills for CC :D <br>🌱 I’m currently learning about networking
-
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lucariki) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:luca@lucariki.top) 
